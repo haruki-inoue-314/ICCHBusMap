@@ -1,0 +1,2673 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "22540 0",
+        "stop_code": null,
+        "stop_name": "西区役所前",
+        "stop_desc": null,
+        "zone_id": "22540 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.434792,
+          34.39466976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "22540 1",
+        "stop_code": null,
+        "stop_name": "西区役所前",
+        "stop_desc": null,
+        "zone_id": "22540 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4346087,
+          34.39443644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50020 0",
+        "stop_code": null,
+        "stop_name": "紙屋町",
+        "stop_desc": null,
+        "zone_id": "50020 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "33"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4558236,
+          34.39557003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50020 4",
+        "stop_code": null,
+        "stop_name": "紙屋町",
+        "stop_desc": null,
+        "zone_id": "50020 4",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.45864,
+          34.39485349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50020 5",
+        "stop_code": null,
+        "stop_name": "紙屋町",
+        "stop_desc": null,
+        "zone_id": "50020 5",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4588445,
+          34.395144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50020 6",
+        "stop_code": null,
+        "stop_name": "紙屋町",
+        "stop_desc": null,
+        "zone_id": "50020 6",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4559397,
+          34.3958245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50020 7",
+        "stop_code": null,
+        "stop_name": "紙屋町",
+        "stop_desc": null,
+        "zone_id": "50020 7",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.45959,
+          34.39462019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50030 4",
+        "stop_code": null,
+        "stop_name": "八丁堀",
+        "stop_desc": null,
+        "zone_id": "50030 4",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.463023,
+          34.39407031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50030 7",
+        "stop_code": null,
+        "stop_name": "八丁堀",
+        "stop_desc": null,
+        "zone_id": "50030 7",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4627731,
+          34.39382033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50040 0",
+        "stop_code": null,
+        "stop_name": "銀山町",
+        "stop_desc": null,
+        "zone_id": "50040 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4668728,
+          34.39335379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50040 1",
+        "stop_code": null,
+        "stop_name": "銀山町",
+        "stop_desc": null,
+        "zone_id": "50040 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4665561,
+          34.39308715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50050 0",
+        "stop_code": null,
+        "stop_name": "稲荷町",
+        "stop_desc": null,
+        "zone_id": "50050 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4708558,
+          34.39282058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50050 1",
+        "stop_code": null,
+        "stop_name": "稲荷町",
+        "stop_desc": null,
+        "zone_id": "50050 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4708558,
+          34.39253728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50060 3",
+        "stop_code": null,
+        "stop_name": "広島駅",
+        "stop_desc": null,
+        "zone_id": "50060 3",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4744719394273,
+          34.3973868238951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50060 5",
+        "stop_code": null,
+        "stop_name": "広島駅",
+        "stop_desc": null,
+        "zone_id": "50060 5",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4735221,
+          34.39607028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50060 9",
+        "stop_code": null,
+        "stop_name": "広島駅",
+        "stop_desc": null,
+        "zone_id": "50060 9",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4745886069318,
+          34.39717018277744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50320 0",
+        "stop_code": null,
+        "stop_name": "本通り",
+        "stop_desc": null,
+        "zone_id": "50320 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "32"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4566736,
+          34.39298698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50320 1",
+        "stop_code": null,
+        "stop_name": "本通り",
+        "stop_desc": null,
+        "zone_id": "50320 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4574068,
+          34.39403688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50340 1",
+        "stop_code": null,
+        "stop_name": "中電前",
+        "stop_desc": null,
+        "zone_id": "50340 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4553573,
+          34.3879875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "50350 1",
+        "stop_code": null,
+        "stop_name": "市役所前",
+        "stop_desc": null,
+        "zone_id": "50350 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4548241,
+          34.38645432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51055 1",
+        "stop_code": null,
+        "stop_name": "アルパーク",
+        "stop_desc": null,
+        "zone_id": "51055 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3941291,
+          34.3741193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51055 5",
+        "stop_code": null,
+        "stop_name": "アルパーク",
+        "stop_desc": null,
+        "zone_id": "51055 5",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3938034,
+          34.3727591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51055 6",
+        "stop_code": null,
+        "stop_name": "アルパーク",
+        "stop_desc": null,
+        "zone_id": "51055 6",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3937559,
+          34.3734134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51320 0",
+        "stop_code": null,
+        "stop_name": "十日市",
+        "stop_desc": null,
+        "zone_id": "51320 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4484241,
+          34.39731971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51320 1",
+        "stop_code": null,
+        "stop_name": "十日市",
+        "stop_desc": null,
+        "zone_id": "51320 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.448490780408,
+          34.3970364079361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51330 0",
+        "stop_code": null,
+        "stop_name": "本川町",
+        "stop_desc": null,
+        "zone_id": "51330 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.449974,
+          34.3970531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51330 1",
+        "stop_code": null,
+        "stop_name": "本川町",
+        "stop_desc": null,
+        "zone_id": "51330 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4505906,
+          34.39670315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51340 0",
+        "stop_code": null,
+        "stop_name": "原爆ドーム前",
+        "stop_desc": null,
+        "zone_id": "51340 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4541237,
+          34.39623659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51340 1",
+        "stop_code": null,
+        "stop_name": "原爆ドーム前",
+        "stop_desc": null,
+        "zone_id": "51340 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "34"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4541404,
+          34.39593662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51410 0",
+        "stop_code": null,
+        "stop_name": "天満町",
+        "stop_desc": null,
+        "zone_id": "51410 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4403582,
+          34.39620302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51410 1",
+        "stop_code": null,
+        "stop_name": "天満町",
+        "stop_desc": null,
+        "zone_id": "51410 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4412581,
+          34.39591973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51540 0",
+        "stop_code": null,
+        "stop_name": "己斐「宮島街道」",
+        "stop_desc": null,
+        "zone_id": "51540 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4276592,
+          34.39646944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51540 1",
+        "stop_code": null,
+        "stop_name": "己斐「宮島街道」",
+        "stop_desc": null,
+        "zone_id": "51540 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4280425,
+          34.39655277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51540 2",
+        "stop_code": null,
+        "stop_name": "己斐「西広島駅」",
+        "stop_desc": null,
+        "zone_id": "51540 2",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4284591,
+          34.3978693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51550 0",
+        "stop_code": null,
+        "stop_name": "己斐本町二丁目",
+        "stop_desc": "ブックオフ前",
+        "zone_id": "51550 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4255928,
+          34.39416965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "51550 1",
+        "stop_code": null,
+        "stop_name": "己斐本町二丁目",
+        "stop_desc": "太陽生命前",
+        "zone_id": "51550 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4258428,
+          34.39420298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "70280 0",
+        "stop_code": null,
+        "stop_name": "井口車庫",
+        "stop_desc": null,
+        "zone_id": "70280 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3825644,
+          34.36487203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "70280 1",
+        "stop_code": null,
+        "stop_name": "井口車庫",
+        "stop_desc": null,
+        "zone_id": "70280 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3827477,
+          34.36442208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "70920 0",
+        "stop_code": null,
+        "stop_name": "河原町",
+        "stop_desc": null,
+        "zone_id": "70920 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4469411,
+          34.39205358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "70920 1",
+        "stop_code": null,
+        "stop_name": "河原町",
+        "stop_desc": null,
+        "zone_id": "70920 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4450913,
+          34.39218687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "70940 0",
+        "stop_code": null,
+        "stop_name": "広島バス本社前",
+        "stop_desc": null,
+        "zone_id": "70940 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4450092,
+          34.36513976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "70940 1",
+        "stop_code": null,
+        "stop_name": "広島バス本社前",
+        "stop_desc": null,
+        "zone_id": "70940 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4448593,
+          34.36413986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71010 0",
+        "stop_code": null,
+        "stop_name": "草津東町",
+        "stop_desc": null,
+        "zone_id": "71010 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4084448,
+          34.38103742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71010 1",
+        "stop_code": null,
+        "stop_name": "草津東町",
+        "stop_desc": null,
+        "zone_id": "71010 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4073116,
+          34.38045413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71040 0",
+        "stop_code": null,
+        "stop_name": "草津病院前",
+        "stop_desc": null,
+        "zone_id": "71040 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3975126,
+          34.37745428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71040 1",
+        "stop_code": null,
+        "stop_name": "草津病院前",
+        "stop_desc": null,
+        "zone_id": "71040 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3961794,
+          34.37710429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71060 0",
+        "stop_code": null,
+        "stop_name": "草津町",
+        "stop_desc": null,
+        "zone_id": "71060 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.404062,
+          34.37927087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71060 1",
+        "stop_code": null,
+        "stop_name": "草津町",
+        "stop_desc": null,
+        "zone_id": "71060 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4032287,
+          34.3788209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71080 0",
+        "stop_code": null,
+        "stop_name": "草津南町",
+        "stop_desc": null,
+        "zone_id": "71080 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4007956,
+          34.37792095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71080 1",
+        "stop_code": null,
+        "stop_name": "草津南町",
+        "stop_desc": null,
+        "zone_id": "71080 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4003957,
+          34.37773763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71190 0",
+        "stop_code": null,
+        "stop_name": "己斐橋",
+        "stop_desc": null,
+        "zone_id": "71190 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4302422,
+          34.39923585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71210 0",
+        "stop_code": null,
+        "stop_name": "己斐本町三丁目",
+        "stop_desc": null,
+        "zone_id": "71210 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.424193,
+          34.39245314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71210 1",
+        "stop_code": null,
+        "stop_name": "己斐本町三丁目",
+        "stop_desc": null,
+        "zone_id": "71210 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4240764,
+          34.39205318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71220 0",
+        "stop_code": null,
+        "stop_name": "庚午北二丁目",
+        "stop_desc": null,
+        "zone_id": "71220 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4218766,
+          34.39046998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71220 1",
+        "stop_code": null,
+        "stop_name": "庚午北二丁目",
+        "stop_desc": null,
+        "zone_id": "71220 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.42121,
+          34.38973671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71230 0",
+        "stop_code": null,
+        "stop_name": "庚午北四丁目",
+        "stop_desc": null,
+        "zone_id": "71230 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4191936,
+          34.38833683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71230 1",
+        "stop_code": null,
+        "stop_name": "庚午北四丁目",
+        "stop_desc": null,
+        "zone_id": "71230 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4187104,
+          34.38762023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71240 0",
+        "stop_code": null,
+        "stop_name": "庚午住宅入口",
+        "stop_desc": null,
+        "zone_id": "71240 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4114445,
+          34.38207069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71240 1",
+        "stop_code": null,
+        "stop_name": "庚午住宅入口",
+        "stop_desc": null,
+        "zone_id": "71240 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4099947,
+          34.38140407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71260 0",
+        "stop_code": null,
+        "stop_name": "庚午住宅",
+        "stop_desc": null,
+        "zone_id": "71260 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4100615,
+          34.37808776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71270 0",
+        "stop_code": null,
+        "stop_name": "庚午中一丁目",
+        "stop_desc": null,
+        "zone_id": "71270 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4168939,
+          34.38598704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71270 1",
+        "stop_code": null,
+        "stop_name": "庚午中一丁目",
+        "stop_desc": null,
+        "zone_id": "71270 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4163273,
+          34.38513712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71280 0",
+        "stop_code": null,
+        "stop_name": "庚午中三丁目",
+        "stop_desc": null,
+        "zone_id": "71280 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4148942,
+          34.38397055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71280 1",
+        "stop_code": null,
+        "stop_name": "庚午中三丁目",
+        "stop_desc": null,
+        "zone_id": "71280 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4146609,
+          34.3834706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71320 0",
+        "stop_code": null,
+        "stop_name": "加古町",
+        "stop_desc": null,
+        "zone_id": "71320 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4493911,
+          34.38875398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71320 1",
+        "stop_code": null,
+        "stop_name": "加古町",
+        "stop_desc": null,
+        "zone_id": "71320 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4496244,
+          34.38873732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71350 0",
+        "stop_code": null,
+        "stop_name": "光南町",
+        "stop_desc": null,
+        "zone_id": "71350 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.445959,
+          34.36752285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71350 1",
+        "stop_code": null,
+        "stop_name": "光南町",
+        "stop_desc": null,
+        "zone_id": "71350 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4460923,
+          34.36728955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71410 0",
+        "stop_code": null,
+        "stop_name": "堺町",
+        "stop_desc": null,
+        "zone_id": "71410 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4463244,
+          34.39561985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71410 1",
+        "stop_code": null,
+        "stop_name": "堺町",
+        "stop_desc": null,
+        "zone_id": "71410 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4452411,
+          34.39498657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71430 0",
+        "stop_code": null,
+        "stop_name": "サンプラザ前",
+        "stop_desc": null,
+        "zone_id": "71430 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3950677,
+          34.3705326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71430 1",
+        "stop_code": null,
+        "stop_name": "サンプラザ前",
+        "stop_desc": null,
+        "zone_id": "71430 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.394996,
+          34.3713684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71650 1",
+        "stop_code": null,
+        "stop_name": "商工センター一丁目",
+        "stop_desc": null,
+        "zone_id": "71650 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3984795,
+          34.37073835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71670 0",
+        "stop_code": null,
+        "stop_name": "商工センター二丁目",
+        "stop_desc": null,
+        "zone_id": "71670 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3980627,
+          34.3729381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71690 0",
+        "stop_code": null,
+        "stop_name": "商工センター三丁目",
+        "stop_desc": null,
+        "zone_id": "71690 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.39303,
+          34.36910509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71690 1",
+        "stop_code": null,
+        "stop_name": "商工センター三丁目",
+        "stop_desc": null,
+        "zone_id": "71690 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3936966,
+          34.36883847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71710 0",
+        "stop_code": null,
+        "stop_name": "商工センター六丁目",
+        "stop_desc": null,
+        "zone_id": "71710 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3892471,
+          34.36748853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71710 1",
+        "stop_code": null,
+        "stop_name": "商工センター六丁目",
+        "stop_desc": null,
+        "zone_id": "71710 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.389797,
+          34.36735522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71720 0",
+        "stop_code": null,
+        "stop_name": "商工センター七丁目",
+        "stop_desc": null,
+        "zone_id": "71720 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3851475,
+          34.3659053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71720 1",
+        "stop_code": null,
+        "stop_name": "商工センター七丁目",
+        "stop_desc": null,
+        "zone_id": "71720 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3855975,
+          34.36558867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71740 0",
+        "stop_code": null,
+        "stop_name": "商工センター入口",
+        "stop_desc": null,
+        "zone_id": "71740 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.393013,
+          34.37592103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71740 1",
+        "stop_code": null,
+        "stop_name": "商工センター入口",
+        "stop_desc": null,
+        "zone_id": "71740 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3930464,
+          34.37472116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71980 0",
+        "stop_code": null,
+        "stop_name": "住吉町",
+        "stop_desc": null,
+        "zone_id": "71980 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4485581,
+          34.38305457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "71980 1",
+        "stop_code": null,
+        "stop_name": "住吉町",
+        "stop_desc": null,
+        "zone_id": "71980 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.448758,
+          34.38405447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "72530 0",
+        "stop_code": null,
+        "stop_name": "中島小学校前",
+        "stop_desc": null,
+        "zone_id": "72530 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4485413,
+          34.38600426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "72530 1",
+        "stop_code": null,
+        "stop_name": "中島小学校前",
+        "stop_desc": null,
+        "zone_id": "72530 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4488079,
+          34.38663753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "72870 0",
+        "stop_code": null,
+        "stop_name": "羽衣町",
+        "stop_desc": null,
+        "zone_id": "72870 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4489082,
+          34.3797716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "72870 1",
+        "stop_code": null,
+        "stop_name": "羽衣町",
+        "stop_desc": null,
+        "zone_id": "72870 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4493582,
+          34.37850507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73290 0",
+        "stop_code": null,
+        "stop_name": "福島町",
+        "stop_desc": null,
+        "zone_id": "73290 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4357085,
+          34.39773611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73290 1",
+        "stop_code": null,
+        "stop_name": "福島町",
+        "stop_desc": null,
+        "zone_id": "73290 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4355252,
+          34.39773611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73410 0",
+        "stop_code": null,
+        "stop_name": "平和記念公園",
+        "stop_desc": null,
+        "zone_id": "73410 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4519408,
+          34.39092046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73410 1",
+        "stop_code": null,
+        "stop_name": "平和記念公園",
+        "stop_desc": null,
+        "zone_id": "73410 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4518741,
+          34.39070381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73470 0",
+        "stop_code": null,
+        "stop_name": "放送会館前",
+        "stop_desc": null,
+        "zone_id": "73470 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4552239,
+          34.3900706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73470 1",
+        "stop_code": null,
+        "stop_name": "放送会館前",
+        "stop_desc": null,
+        "zone_id": "73470 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4550072,
+          34.38987062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73690 0",
+        "stop_code": null,
+        "stop_name": "緑大橋西詰",
+        "stop_desc": null,
+        "zone_id": "73690 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4410416,
+          34.39322002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73690 1",
+        "stop_code": null,
+        "stop_name": "緑大橋西詰",
+        "stop_desc": null,
+        "zone_id": "73690 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4409249,
+          34.3930367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73780 0",
+        "stop_code": null,
+        "stop_name": "南吉島",
+        "stop_desc": null,
+        "zone_id": "73780 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4438094,
+          34.36210673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73780 1",
+        "stop_code": null,
+        "stop_name": "南吉島",
+        "stop_desc": null,
+        "zone_id": "73780 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4430762,
+          34.36160677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73790 0",
+        "stop_code": null,
+        "stop_name": "都町",
+        "stop_desc": null,
+        "zone_id": "73790 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.437125,
+          34.39725285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "73790 1",
+        "stop_code": null,
+        "stop_name": "都町",
+        "stop_desc": null,
+        "zone_id": "73790 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.437825,
+          34.39693623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74330 0",
+        "stop_code": null,
+        "stop_name": "吉島一丁目",
+        "stop_desc": null,
+        "zone_id": "74330 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.449225,
+          34.376022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74330 1",
+        "stop_code": null,
+        "stop_name": "吉島一丁目",
+        "stop_desc": null,
+        "zone_id": "74330 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4491751,
+          34.37528875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74340 0",
+        "stop_code": null,
+        "stop_name": "吉島二丁目",
+        "stop_desc": null,
+        "zone_id": "74340 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4485085,
+          34.37412219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74340 1",
+        "stop_code": null,
+        "stop_name": "吉島二丁目",
+        "stop_desc": null,
+        "zone_id": "74340 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4484919,
+          34.3734556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74350 0",
+        "stop_code": null,
+        "stop_name": "吉島営業所",
+        "stop_desc": null,
+        "zone_id": "74350 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.441743,
+          34.36047353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74350 1",
+        "stop_code": null,
+        "stop_name": "吉島営業所",
+        "stop_desc": null,
+        "zone_id": "74350 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4410764,
+          34.36057351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74360 0",
+        "stop_code": null,
+        "stop_name": "吉島町",
+        "stop_desc": null,
+        "zone_id": "74360 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4486248,
+          34.38138808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74360 1",
+        "stop_code": null,
+        "stop_name": "吉島町",
+        "stop_desc": null,
+        "zone_id": "74360 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4488415,
+          34.38152141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74390 0",
+        "stop_code": null,
+        "stop_name": "吉島病院",
+        "stop_desc": null,
+        "zone_id": "74390 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4515918,
+          34.36870616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74390 1",
+        "stop_code": null,
+        "stop_name": "吉島病院",
+        "stop_desc": null,
+        "zone_id": "74390 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4516085,
+          34.36870616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74395 0",
+        "stop_code": null,
+        "stop_name": "吉島アパート前",
+        "stop_desc": null,
+        "zone_id": "74395 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.450492,
+          34.36600643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74395 1",
+        "stop_code": null,
+        "stop_name": "吉島アパート前",
+        "stop_desc": null,
+        "zone_id": "74395 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4503587,
+          34.36613975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74400 0",
+        "stop_code": null,
+        "stop_name": "吉島病院入口",
+        "stop_desc": null,
+        "zone_id": "74400 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4465922,
+          34.36910603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74400 1",
+        "stop_code": null,
+        "stop_name": "吉島病院入口",
+        "stop_desc": null,
+        "zone_id": "74400 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4468755,
+          34.36925602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74410 0",
+        "stop_code": null,
+        "stop_name": "広島南特別支援学校前",
+        "stop_desc": null,
+        "zone_id": "74410 0",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.447592,
+          34.3716891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "74410 1",
+        "stop_code": null,
+        "stop_name": "広島南特別支援学校前",
+        "stop_desc": null,
+        "zone_id": "74410 1",
+        "stop_url": null,
+        "location_type": "0",
+        "parent_station": null,
+        "stop_timezone": null,
+        "wheelchair_boarding": null,
+        "platform_code": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4474754,
+          34.37077253
+        ]
+      }
+    }
+  ]
+}
